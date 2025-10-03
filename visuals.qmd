@@ -1,0 +1,18 @@
+# Visuals
+
+## High-level summary
+
+![](resources/smarter-hospital-planning.png){width=100%}
+
+## Communities LinkedIn Carousel
+
+![](resources/left-shift.gif)
+
+
+## Model flow
+
+![](resources/model-flow.jpg){width=100%}
+
+## A probabilistic model
+
+![](resources/probabilistic-model.jpg){width=100%}

@@ -1,0 +1,37 @@
+# Briefing pack
+
+## One-Pager: Key Messages
+- Transparent, open-source model for NHS planning
+- Built by and for NHS analysts and strategists
+- Already supporting big decisions on care transformation
+- Freely available to adapt locally
+
+Contact us to learn more.
+
+##  Do’s and Don’ts
+### ✅ Do
+- Say it's NHS-built and NHS-focused
+- Use concrete examples
+- Emphasise transparency
+
+### ❌ Don’t
+- Call it AI
+- Oversell or promise unrealistic outcomes
+- Say it replaces human judgment
+
+## Talking Points by Audience
+### Execs
+- "This helps reduce uncertainty in planning."
+- "Used in ICS-level transformation work."
+
+### Analysts
+- "Code is open and explainable."
+- "Flexible to local needs."
+
+### Press/Public
+- "Built with NHS. Now open-source."
+- "Backed by real-world use."
+
+## Slides templates
+
+- Link to branded presentations / slide packs

@@ -1,0 +1,31 @@
+# Messaging Guide
+
+## Tagline
+
+Helping the NHS plan smarter with open, explainable models that adapt to real-world change.
+
+## Elevator Pitch
+
+Our statistical model helps NHS planners and analysts make smarter decisions about services and resources. It’s open, adaptable, and built to reflect real-world change across population needs and care pathways.
+
+## Key Messages
+
+- Built for the NHS, with NHS priorities at the core
+- Transparent and open-source: no black boxes
+- Helps shift care upstream by forecasting future needs
+- Already in use in major NHS transformation projects
+- Designed for planners, analysts, and execs alike
+
+##  FAQs
+**Q: Is this an AI tool?**
+A: No—it's a transparent statistical model, designed to be explainable and modifiable.
+
+**Q: Who should use this model?**
+A: NHS data teams, analysts, and transformation leads.
+
+**Q: How do I access the model?**
+A: It’s available open-source on GitHub. Link: [placeholder]
+
+**Q: Who built the model**
+A: [The Strategy Unit](), commissioned by the [New Hospital Programme (NHP)](). 
+

@@ -1,0 +1,26 @@
+# Links
+
+## Documentation
+
+- [Futures NHS page for trusts using the model](https://future.nhs.uk/NewHospitalProgrammeDigital)
+- [Project documentation](https://connect.strategyunitwm.nhs.uk/nhp/project_information/)
+- [Explore the code](https://github.com/The-Strategy-Unit/nhp_model)
+
+## Relevant SU blog posts
+
+Since we don't have a " demand model tag (yet...)
+
+- [Our role in the New Hospital Programme](https://www.strategyunitwm.nhs.uk/news/our-role-new-hospital-programme)
+- [Transforming Hospital Planning with an Open-Source Demand and Capacity Model​](https://www.strategyunitwm.nhs.uk/news/transforming-hospital-planning-open-source-demand-and-capacity-model)
+- [Strategy Unit demand model wins prestigious Florence Nightingale Award](https://www.strategyunitwm.nhs.uk/news/strategy-unit-demand-model-wins-prestigious-florence-nightingale-award)
+- [A missing element in ‘shifting care’](https://www.strategyunitwm.nhs.uk/publications/missing-element-shifting-care)
+
+## Videos
+
+### MAN Huddle: Introducing the Strategy Unit Demand Model - 04.09.25
+
+{{< video https://www.youtube.com/watch?v=DdYUSW2VIM >}}
+
+### HACA 2023: An introduction to the New Hospital Programme demand model)
+
+{{< video https://www.youtube.com/watch?v=vXBxDOa6tfw >}}

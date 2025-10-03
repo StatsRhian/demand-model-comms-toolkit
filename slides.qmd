@@ -1,0 +1,12 @@
+# Previous presentations
+
+- [Activity and capacity modelling for the New Hospital Programme](resources/StevenWyatt%20-%20Activity%20and%20Capacity%20Modelling.pptx)
+
+- [Demand and Capacity Model overview](resources/NHP%20Demand%20and%20Capacity%20Modelling%20FutureNHS%20Slides%20V1.pptx)
+
+- [Transforming Hospital Planning with an Open-Source Demand Model](https://the-strategy-unit.github.io/data_science/presentations/2025-09-04_demand-presentation/#/title-slide)
+
+- [Building a model by the NHS, for the NHS](https://the-strategy-unit.github.io/data_science/presentations/2025-08-29_adruk-nhp/#/title-slide)
+
+- [A Technical Deep Dive for Data Scientists](https://the-strategy-unit.github.io/data_science/presentations/2025-05-13_NHP_DS_deep_dive/#/title-slide)
+

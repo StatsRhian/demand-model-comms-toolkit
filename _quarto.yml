@@ -1,0 +1,30 @@
+project:
+  type: book
+
+book:
+  title: "Demand Model Comms Toolkit"
+  author: "The Strategy Unit Impact team"
+  chapters:
+    - index.qmd
+    - messaging-guide.qmd
+    - exec-summary.qmd
+    - technical-explainer.qmd
+    - briefing-pack.qmd
+    - quotes.qmd
+    - slides.qmd
+    - visuals.qmd
+    - statistics.qmd
+    - case-studies.qmd
+    - links.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: custom.css
+    number-sections: false
+execute:
+  echo: false
+
+

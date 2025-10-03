@@ -1,0 +1,49 @@
+# Statistics
+
+- Used by 18 trusts
+- 92 mitigators
+- Over 140 million patient records
+
+
+
+```{r multiple}
+value_boxes <- list(
+  bslib::value_box(
+    title = "NHS trusts using the model",
+    value = "27+",
+    showcase = bsicons::bs_icon("hospital"),
+    theme = "primary"
+  ),
+  bslib::value_box(
+    title = "Looking ahead",
+    value = "2041/42",
+    showcase = bsicons::bs_icon("graph-up"),
+    theme = "primary"
+  ),
+  bslib::value_box(
+    title = "Customisation options",
+    value = "90+ ",
+    showcase = bsicons::bs_icon("gear"),
+    theme = "primary"
+  ),
+  bslib::value_box(
+    title = "Rows of real hospital data",
+    value = "140 million",
+    showcase = bsicons::bs_icon("journal-medical"),
+    theme = "primary"
+  )
+)
+
+
+bslib::layout_column_wrap(
+  width = "150px",
+  !!!value_boxes[1:2]
+)
+
+
+bslib::layout_column_wrap(
+  width = "150px",
+  !!!value_boxes[3:4]
+)
+
+```

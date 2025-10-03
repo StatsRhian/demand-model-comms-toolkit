@@ -1,0 +1,16 @@
+# Executive Summary
+
+Our new statistical model is helping the NHS plan services better—whether it's shifting care upstream, allocating resources, or modelling future demand. Built with NHS partners and now open-source, it's already being used in major transformation projects.
+
+## Why it matters
+
+- Improves strategic planning
+- Transparent and adaptable
+- Already delivering impact
+
+## Use Cases
+
+- Community-based care planning
+- Capacity modelling
+
+Contact: [model-team@nhs.net]()
